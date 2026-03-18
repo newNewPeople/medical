@@ -1,0 +1,81 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "首页"
+      }
+    },
+    {
+      "path": "pages/consultation/consultation",
+      "style": {
+        "navigationBarTitleText": "医护咨询"
+      }
+    },
+    {
+      "path": "pages/recipe/recipe",
+      "style": {
+        "navigationBarTitleText": "食谱推荐"
+      }
+    },
+    {
+      "path": "pages/my/my",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/symptom-evaluation/symptom-evaluation",
+      "style": {
+        "navigationBarTitleText": "症状自评"
+      }
+    },
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#6B7785",
+    "selectedColor": "#2D8CF0",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "height": "62px",
+    "fontSize": "14px",
+    "iconWidth": "28px",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tab/home.png",
+        "selectedIconPath": "static/tab/home-active.png"
+      },
+      {
+        "pagePath": "pages/consultation/consultation",
+        "text": "医护咨询",
+        "iconPath": "static/tab/consultation.png",
+        "selectedIconPath": "static/tab/consultation-active.png"
+      },
+      {
+        "pagePath": "pages/recipe/recipe",
+        "text": "食谱推荐",
+        "iconPath": "static/tab/recipe.png",
+        "selectedIconPath": "static/tab/recipe-active.png"
+      },
+      {
+        "pagePath": "pages/my/my",
+        "text": "我的",
+        "iconPath": "static/tab/my.png",
+        "selectedIconPath": "static/tab/my-active.png"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "术后营养管理",
+    "navigationBarBackgroundColor": "#F7FAFC",
+    "backgroundColor": "#F5F7FA"
+  }
+}
